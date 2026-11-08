@@ -1,8 +1,4 @@
 # Introduction to Applied Ontology  
-**Format:** Asynchronous / Online  
-**Duration:** 15 Weeks  
-**Instructor:** Dr. John Beverley  
-**Contact:** ncornetwork@gmail.com
 
 ## Course Description
 This course introduces participants to the theory and practice of **applied ontology**, a field concerned with the systematic disambiguation of information using machines. Participants learn what ontologies are, how they are built, and how they are used to solve real-world problems. By the end of the course, participants will be able to understand and contribute to ontology development projects, evaluate ontological models, and apply ontological reasoning to interdisciplinary domains such as defense, health, and artificial intelligence.
@@ -54,27 +50,3 @@ Students will study how ontologies drive interoperability in critical applied do
 | 13 | **Medicine** | [Promoting Healthy Aging]() | None | 
 | 14 | **Artificial Intelligence 1** | [Ontologies in the Era of LLMs](https://www.researchgate.net/publication/376976321_Ontologies_in_the_era_of_large_language_models_-_a_perspective) | None | 
 | 15 | **Artificial Intelligence 2** | [Multiple Roles of Ontologies in Explainable AI](https://arxiv.org/pdf/2311.04778) | [Exam #2](https://forms.office.com/r/5VdyTaum0H) | 
-
-## Assessment
-Nearly each week, there will be an assignment that must be completed. Assingments will be taken online. The course schedule includes links to each assignment by week it is due. Each assignment is due by Friday evening at 11:59 of the week that it is assigned. 
-
-You must input your full name when you complete the assignment. If you do not, you will not receive credit. 
-
-| **Component** | **Weight** |
-|:--|:--:|
-| HWs  | 5% each |
-| Exams  | 25% each |
-
-## Grading Scale
-
-| **Grade** | **Range** |
-|:--:|:--:|
-| A | 93–100 |
-| A– | 90–92 |
-| B+ | 87–89 |
-| B | 83–86 |
-| B– | 80–82 |
-| C+ | 77–79 |
-| C | 73–76 |
-| D | 65–72 |
-| F | <65 |
